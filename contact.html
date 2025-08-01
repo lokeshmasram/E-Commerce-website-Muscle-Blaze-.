@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Contact Us - Muscle Blaze</title>
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <div class="contact-container">
+      <h1>Contact Us</h1>
+      <p>
+        We’re here to help! If you have any questions, feedback, or concerns
+        about our products or services, feel free to reach out to us.
+      </p>
+
+      <section class="contact-section">
+        <h2>General Inquiries:</h2>
+        <p>
+          For any general queries, comments, or support regarding your
+          experience with Muscle Blaze, please email or call us:
+        </p>
+        <ul>
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:info@MuscleBlaze.com">info@MuscleBlaze.com</a>
+          </li>
+          <li><strong>Phone:</strong> +91 8527732632</li>
+        </ul>
+        <p>
+          Our customer service team is available from Monday to Friday, 9:00 AM
+          to 6:00 PM IST.
+        </p>
+      </section>
+
+      <section class="contact-section">
+        <h2>Grievance Officer:</h2>
+        <p>
+          If you have any grievances or complaints regarding any product or
+          service, contact our Grievance Officer:
+        </p>
+        <ul>
+          <li><strong>Grievance Officer:</strong> Mr. Brahm Rishi Sharma</li>
+          <li>
+            <strong>Mailing Address:</strong><br />
+            Bright Lifecare Private Limited<br />
+            312 AJ Chamber, Street No.4<br />
+            Nai Wala, Karol Bagh, New Delhi - 110005, India
+          </li>
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:info@MuscleBlaze.com">info@MuscleBlaze.com</a>
+          </li>
+        </ul>
+        <p>
+          We will respond to all grievances within one month of receiving them.
+        </p>
+      </section>
+      <h2>Have a Query, Help, or Complaint?</h2>
+<!-- Query Text Box -->
+<textarea id="queryBox" placeholder="Type your message here..." rows="4" 
+    style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 5px;"></textarea>
+
+<!-- Send Button -->
+<button id="sendButton" 
+    style="margin-top: 10px; padding: 10px 15px; font-size: 16px; background-color: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer;">
+    Send
+</button>
+
+<!-- Success Message -->
+<p id="successMessage" style="color: green; font-size: 18px; font-weight: bold; text-align: center; display: none;">
+    Sent ✔.<br> Thank you for sharing your views/complaint to the company.<br> The statement is being reviewed by the company.
+</p>
+
+<!-- JavaScript -->
+<script>
+    document.getElementById("sendButton").addEventListener("click", function () {
+        // Show success message
+        document.getElementById("successMessage").style.display = "block";
+        
+        // Clear text box after sending
+        document.getElementById("queryBox").value = "";
+    });
+</script> <!--
+s nis a comment*/
+-->
+
+
+  </body>
+</html>
